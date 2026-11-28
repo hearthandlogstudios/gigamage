@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: GigaMage
+## Notes: Mage tools, starting with the portal helper: a floating round launcher for portal mages: a ring of conjure, teleport, portal and scroll buttons, reagent watch, an alt ring with one click party invites, and a one click rotating trade advert.
+## Author: Hearth & Log Studios
+## Version: 0.6.1
+## IconTexture: Interface\AddOns\GigaMage\Media\mage_portal
+## AddonCompartmentFunc: GigaMage_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: GigaMage_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: GigaMage_OnAddonCompartmentLeave
+## SavedVariables: GigaMageDB
+
+Core.lua
+modules/Portals/Scan.lua
+modules/Portals/Mage.lua
+modules/Portals/Reagents.lua
+modules/Portals/Alts.lua
+modules/Portals/Ad.lua
+modules/Portals/Liminal.lua
+modules/Portals/UI.lua
+modules/Portals/Options.lua
